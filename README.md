@@ -267,7 +267,7 @@ lib/
 </td>
 <td align="center">
 <b>Tiempo Agotado</b><br><br>
-<img src="assets/images/Tiempo.jpeg" width="220" alt="Correct Answer"/>
+<img src="assets/images/tiempo.jpeg" width="220" alt="Correct Answer"/>
 </td>
 </tr>
 </table>
