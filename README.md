@@ -252,15 +252,11 @@ lib/
 <b>Respuesta Incorrecta</b><br><br>
 <img src="assets/images/fall.jpeg" width="220" alt="Correct Answer"/>
 </td>
-<td align="center">
-<b>Tiempo Agotado</b><br><br>
-<img src="assets/images/Tiempo.jpeg" width="220" alt="Correct Answer"/>
-</td>
 </tr>
 </table>
 </div>
 
-### Pantalla de Resultados
+### Pantalla de Resultados y de Tiempo Agotado
 
 <div align="center">
 <table>
@@ -268,6 +264,10 @@ lib/
 <td align="center">
 <b>Resultados Finales</b><br><br>
 <img src="assets/images/result.jpeg" width="220" alt="Results Screen"/>
+</td>
+<td align="center">
+<b>Tiempo Agotado</b><br><br>
+<img src="assets/images/Tiempo.jpeg" width="220" alt="Correct Answer"/>
 </td>
 </tr>
 </table>
